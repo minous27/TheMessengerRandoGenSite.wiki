@@ -1,6 +1,8 @@
 # The Messenger Randomizer Seed Generator Wiki
 This wiki contains information about the seed generation site, including some history on it and instructions on it's use. This wiki will be focused on the site itself, for more information on the randomizer mod, please visit the [The Messenger Randomizer Mod wiki](https://github.com/minous27/TheMessengerRandomizerMod/wiki).
 
+URL for the site - https://www.messengerrando.com/
+
 ## History
 **TL;DR - Site make seed for Messenger Randomizer mod.**
 
