@@ -19,6 +19,7 @@ The site is used to generate seed/mapping files for a file slot in the game, mea
     * _Not selected_ (default) - Logic will not be considered when placing items. Seed can quite possibly be unbeatable through normal means (looking at you, Out-Of-Bounds players ;) )
     * _Selected_ - Logic will be used to ensure that items are located in places that should be accessible based on where everything is placed. This means that no item that is required to beat the game should be inaccessible to the average player.
 * **Seed(optional)** - This optional field is where players can input a seed number if they are attempting to generate a known seed to play. This might be used if trying to run a seed you ran before or if you want to run a seed someone else has and try to beat it faster or something.
+* **Clear** - Clears the seed and its info from the form.
 * **File Slot(1-3)** - The selection will associate the mappings to the file slot used when playing in-game. Meaning slot 1 would be the top save file, and so on.
 * **Difficulty** - Currently determines the amount of checks involved in the game.
   * _Basic_ (default) - This setting uses only the basic list of items and locations.
@@ -26,6 +27,7 @@ The site is used to generate seed/mapping files for a file slot in the game, mea
 * **Generate button** - Used to perform generation of the mappings to be downloaded. This must be used every time settings are changed.
 * **Download** - Disabled until mappings are generated for the first time. Used to download the mappings file to be used with the mod.
   * Note - Make sure you regenerate mappings if you change settings before downloading, otherwise you'll download what you previously generated.
+* **Spoiler Log** - When a seed number is provided, this button will display the spoiler log for that seed. Use it at your own discretion, would hate to spoil a perfectly good rando run.
 
 ## Contact Us
 If you run into issues with the generator or have any questions please feel free to reach out to us in the [Messenger Mods discord](https://discord.gg/ZPtgJ38). Use the **#mod-discussion-general** channel for these discussions.
